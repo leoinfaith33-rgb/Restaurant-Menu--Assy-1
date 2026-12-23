@@ -1,0 +1,78 @@
+section{
+    display: flex;
+    background-color: rgba(245, 89, 89, 0.721);
+    background-blend-mode: lighten;
+}
+.spot{
+    margin: 1px;
+    border-radius: 100px;
+    padding-left: 300px;
+    padding-right: 50px;
+    padding-top: 15px;
+    padding-bottom: 1px;
+    text-align: center;
+    font-size: 200px;
+    font-style: italic;
+    text-decoration-color: red;
+    letter-spacing: 100px;
+    width: 100%;
+}
+#name1{
+    text-shadow:
+        15px 0px 3px rgb(249, 194, 12),
+        35px 0px 3px rgb(237, 249, 17)
+}
+header{
+    padding: 10px;
+    display: flex;
+    background-color: rgb(243, 169, 32);
+    justify-content: space-between;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-decoration: none;
+    font-size: 75px;
+}
+body{
+    background-color: rgb(247, 211, 29);
+    margin: 3px;
+    width: auto;
+    height: 100%;
+    border: 5px solid orange;
+    border-radius: 10px;
+}
+nav{
+    justify-content: space-between;
+}
+a{
+    border: 2px;
+    padding: 3px;
+}
+img{
+    padding-left: 50px;
+    padding-top: 50px;
+    padding-right: 50px;
+    align-content: center;
+    width: 1000px;
+    height: 1000px;
+    display:flexbox;
+    position: relative;
+}
+.foot{
+    display: flex;
+    background-color: rgb(243, 169, 32);
+    justify-content: space-between;
+    font-size: 50px;
+    font-weight: 1000px;
+    text-align: center;
+    padding: 10px;
+    padding-left: 250px;
+    padding-right: 250px;
+}
+.foot1{
+    background-color: rgb(41, 147, 2);
+    font-size: 100px;
+}
+.foot2{
+    background-color: rgb(41, 147, 2);
+    font-size: 100px;
+}
